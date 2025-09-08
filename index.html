@@ -1,0 +1,70 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Formulario</title>
+    </head>
+
+    <body>
+        <div>
+            <a href="">Home</a> /
+            <a href="https://www.google.com">Acesse o Google</a>
+        </div>
+        <img src="LogoFatec.png" width="200" alt="Logo da Fatec">
+
+        <h1>Formulário de cadastro</h1>
+        <p>Insira seus dados abaixo para se cadastrar em nosso site.</p>
+        
+        <form>
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+                <fieldset>
+                    <legend>Nome e Sobrenome</legend>
+                    <input type="text" placeholder="Nome" required>
+                    <br>
+                    <input type="text" placeholder="Sobrenome" required>
+                </fieldset>
+                <fieldset>
+                    <legend>E-mail e Senha</legend>
+                    <input type="email" placeholder="E-mail" required>
+                    <br><br>
+                    <input type="password" minlenght="8" placeholder="Senha(mínimo 8 caracteres)" required>
+                    <br>
+                    <input type="password" minlength="8" placeholder="Repita a senha" required>
+                </fieldset>
+                <fieldset>
+                    <legend>Data de Nascimento</legend>
+                    <input type="date" required>
+                </fieldset>
+                <fieldset>
+                    <legend>Gênero</legend>
+                    <input type="radio" id="masc" name="genero" value="masculino">
+                    <label for="masc">Masculino</label>
+                    <br>
+                    <input type="radio" id="fem" name="genero" value="feminino">
+                    <label for="fem">Feminino</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Interesses</legend>
+                    <input type="checkbox" id="prog" name="prog" value="programacao">
+                    <label for="prog">Programação</label><br>
+                    <input type="checkbox" id="jogos" name="jogos" value="jogos">
+                    <label for="jogos">Jogos</label><br>
+                    <input type="checkbox" id="noticias" name="noticias" value="noticias">
+                    <label for="noticias">Notícias</label><br>
+                    <input type="checkbox" id="esportes" name="esportes" value="esportes">
+                    <label for="esportes">esportes</label><br>
+                    <input type="checkbox" id="viagens" name="viagens" value="viagens">
+                    <label for="viagens">Viagens</label><br>
+                    <label>
+                        <input type="checkbox" name="outros" value="outros">
+                        Outros
+                        <input type="text" name="texto-outros">
+                    </label>
+                </fieldset>
+            </fieldset>
+            <input type="submit" value="Cadastrar">
+            <input type="reset" value="Limpar">
+        </form>
+    </body>
+</html>
